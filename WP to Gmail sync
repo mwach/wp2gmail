@@ -1,0 +1,4 @@
+#!/bin/bash
+# Entry point for the launchd agent (local.wp2gmail). The file name is what
+# macOS shows in System Settings > Login Items > App Background Activity.
+exec "$(dirname "$0")/run.sh" "$@"
